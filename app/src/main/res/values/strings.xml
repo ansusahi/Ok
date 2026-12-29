@@ -1,0 +1,132 @@
+<resources>
+    <string name="app_name">MultiDeck</string>
+    <string name="app_subtitle">Code &amp; Multi-View Manager V9.0</string>
+
+    <!-- Navigation -->
+    <string name="nav_deck">Deck</string>
+    <string name="nav_profiles">IDs</string>
+    <string name="nav_monitors">Monitors</string>
+    <string name="nav_settings">Controls</string>
+
+    <!-- Top Action Bar -->
+    <string name="action_paste">PASTE</string>
+    <string name="action_login_all">Login All</string>
+    <string name="action_refresh_all">Refresh All</string>
+    <string name="action_hide_bar">HIDE</string>
+    <string name="action_show_bar">SHOW</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_manage_ids">Manage IDs / Add New</string>
+    <string name="action_redeem_again">Redeem Again</string>
+    <string name="action_clear_cache">CLEAR CACHE</string>
+    <string name="action_clear_media_cache">CLEAR IMAGE/CSS CACHE</string>
+    <string name="action_add_profile">Add New ID</string>
+    <string name="action_add_monitor">Add Monitor</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_copy_selected">Copy Selected</string>
+    <string name="action_clear_queue">Clear</string>
+    <string name="action_apply_url">Go</string>
+    <string name="action_reset_local">Reset</string>
+    <string name="action_back">Back</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_open_external">Open Link</string>
+    <string name="action_copy_code">Copy Code</string>
+    <string name="action_mark_used">Mark Used</string>
+    <string name="action_add_manual_code">Add Code</string>
+
+    <!-- Status Toggles -->
+    <string name="toggle_auto">AUTO</string>
+    <string name="toggle_omni">OMNI</string>
+    <string name="toggle_filter">Filter</string>
+    <string name="toggle_popup_x">Popup X</string>
+    <string name="toggle_ocr_assist">Auto OCR Assist</string>
+    <string name="toggle_multi_tap">MULTI TAP</string>
+    <string name="toggle_keyboard_full">KEYBOARD FULL</string>
+    <string name="toggle_block_loading">BLOCK LOADING</string>
+    <string name="toggle_full_ui">FULL UI</string>
+    <string name="toggle_vertical_scroll">VERTICAL SCROLL</string>
+    <string name="toggle_grid_view">GRID VIEW</string>
+    <string name="toggle_dark_mode">Dark Mode</string>
+    <string name="toggle_webview_anim">WebView Animations</string>
+    <string name="toggle_cross_sync">Cross-Profile Sync</string>
+    <string name="toggle_multi_code">Multi Code Selector</string>
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+
+    <!-- Quick Tabs inside Profile Cards -->
+    <string name="tab_home">Home</string>
+    <string name="tab_gift_page">Gift Page</string>
+    <string name="tab_activity">Activity</string>
+    <string name="tab_account">Account</string>
+
+    <!-- Community & Support -->
+    <string name="section_community">Join Our Community</string>
+    <string name="community_telegram">Telegram</string>
+    <string name="community_youtube">YouTube</string>
+    <string name="community_tg_short">TG</string>
+    <string name="community_yt_short">YT</string>
+    <string name="community_contact">Contact Us @Sameer</string>
+
+    <!-- Monitors & API -->
+    <string name="title_monitors">Setup Game TG Monitors</string>
+    <string name="button_official_tg_api">+ Official TG API</string>
+    <string name="subtitle_monitors">Configure local channel rules, keyword filters, and optional API endpoint notes for incoming code drops.</string>
+    <string name="label_channel_name">Channel / Monitor Name</string>
+    <string name="label_channel_handle">Channel Handle (e.g. @channel)</string>
+    <string name="label_keyword_filter">Code Prefix / Keyword Filter</string>
+    <string name="label_api_endpoint">Official TG API Endpoint / Notes</string>
+    <string name="empty_monitors_title">No monitors configured</string>
+    <string name="empty_monitors_desc">Add a Telegram channel rule or save your Official TG API settings to organize code tracking.</string>
+
+    <!-- Profile Manager -->
+    <string name="title_manage_ids">Manage IDs &amp; Workspaces</string>
+    <string name="label_profile_name">Profile Label</string>
+    <string name="label_profile_tag">Group Tag</string>
+    <string name="label_tracked_amount">Tracked Value</string>
+    <string name="label_home_url">Home URL (https://…)</string>
+    <string name="label_gift_url">Gift / Redeem URL (https://…)</string>
+    <string name="label_account_url">Account / Login URL (https://…)</string>
+    <string name="label_activity_url">Activity Tab URL (https://…)</string>
+    <string name="label_profile_active">Show in Active Deck</string>
+    <string name="empty_profiles_title">No active workspace IDs</string>
+    <string name="empty_profiles_desc">Tap Add New ID to create a browser deck profile with custom shortcut links.</string>
+
+    <!-- Sections -->
+    <string name="section_quick_controls">Deck Controls</string>
+    <string name="section_layout_display">Layout &amp; WebView Display</string>
+    <string name="section_automation_assist">Queue &amp; Code Assist</string>
+    <string name="section_cache_storage">Storage &amp; Cache</string>
+    <string name="section_queue_strip">Code Queue</string>
+    <string name="queue_empty_hint">Clipboard queue empty. Copy a code and tap PASTE, or add one manually.</string>
+    <string name="cache_status_label">WebView Cache</string>
+    <string name="cache_media_label">Image &amp; CSS Cache</string>
+    <string name="msg_clipboard_empty">Clipboard is empty</string>
+    <string name="msg_cache_cleared">WebView cache cleared</string>
+    <string name="msg_media_cache_cleared">Image &amp; CSS cache cleared</string>
+    <string name="msg_refreshed_all">Refreshed all active panes</string>
+    <string name="msg_login_all">Navigated all active panes to Account tab</string>
+    <string name="msg_redeem_again">Re-loaded Gift Page with active code</string>
+    <string name="msg_copied_code">Copied to clipboard</string>
+    <string name="msg_no_external_app">No app available to open link</string>
+    <string name="msg_profile_saved">Profile saved</string>
+    <string name="msg_profile_deleted">Profile removed</string>
+    <string name="msg_monitor_saved">Monitor config saved locally</string>
+    <string name="msg_api_saved">API note saved locally</string>
+    <string name="msg_invalid_url">Use a valid https:// URL or leave blank for local dashboard</string>
+    <string name="msg_note_policy">Note: API credentials stay stored only on this device. Automated captcha solving and real-money betting are intentionally excluded.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_deck_banner">MultiDeck dark control workspace banner</string>
+    <string name="cd_monitor_illustration">Connected channel monitor illustration</string>
+    <string name="cd_close_popup">Close overlay popup</string>
+    <string name="cd_refresh_pane">Refresh workspace pane</string>
+    <string name="cd_expand_pane">Expand or collapse workspace pane</string>
+    <string name="cd_edit_profile">Edit profile</string>
+    <string name="cd_delete_profile">Delete profile</string>
+    <string name="cd_paste_clipboard">Paste codes from clipboard</string>
+    <string name="cd_add_code">Add code manually</string>
+    <string name="cd_clear_queue">Clear queued codes</string>
+    <string name="cd_toggle_bar">Toggle control bar visibility</string>
+    <string name="cd_fullscreen">Toggle full screen</string>
+</resources>

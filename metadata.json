@@ -1,0 +1,6 @@
+{
+  "name": "MultiDeck",
+  "description": "Multi-session web workspace manager with clipboard code queuing, layout toggles, and cache tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
